@@ -12,11 +12,11 @@ In order to start the stream, run the script
 ```
 To start the two MIDAS nodes, run the script
 ```
-  midas_node_example_A.py
+  midas_node_example_A.py config.ini node_A
 ```
 and
 ```
-  midas_node_example_B.py
+  midas_node_example_B.py config.ini node_B
 ```
 in different terminals (processes) than the streamer.
 
