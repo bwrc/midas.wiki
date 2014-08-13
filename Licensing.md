@@ -1,0 +1,10 @@
+MIDAS is licensed under the [MIT license](http://opensource.org/licenses/MIT).
+
+MIDAS also requires the following projects:
+
+* [Lab Streaming Layer](https://code.google.com/p/labstreaminglayer/) for handling of signal streams (MIT license)
+* [ZeroMQ](http://zeromq.org/), [PyZMQ](https://github.com/zeromq/pyzmq/) and [Pyre](https://github.com/zeromq/pyre) for interprocess communication and signalling (LGPL license)
+* [Bottle](http://bottlepy.org/docs/dev/index.html) to provide a web framework (MIT license)
+* [Waitress](https://github.com/Pylons/waitress) to provide a web server (ZPL license)
+
+Only a slightly modified version of [PyLSL](https://code.google.com/p/labstreaminglayer/source/browse/LSL/liblsl-Python/pylsl.py) is distributed with MIDAS, the other dependencies must be fetched and installed manually, according to the instuctions in [[Installation]],
