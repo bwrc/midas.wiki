@@ -4,3 +4,5 @@
 
 [[Background]]
 
+[[Design goals]]
+
