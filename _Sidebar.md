@@ -1,8 +1,8 @@
-[[Home]]
+1. [[Home]]
 
-[[Installation]]
+2. [[Installation]]
 
-[[Background]]
+3. [[Background]]
 
-[[Design goals]]
+4. [[Design goals]]
 
