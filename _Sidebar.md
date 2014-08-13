@@ -1,8 +1,9 @@
 # Table of Contents
 1. [[Home]]
-2. [[Installation]]
-3. [[Background]]
-4. [[Design goals]]
-5. [[Usage]]
+2. [[Licensing]]
+3. [[Installation]]
+4. [[Background]]
+5. [[Design goals]]
+6. [[Usage]]
   * [[Running the examples]]
 
