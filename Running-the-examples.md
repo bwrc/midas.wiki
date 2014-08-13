@@ -24,3 +24,5 @@ Finally, start the dispatcher by running
 ```
   midas_dispatcher_example.py
 ```
+
+You can now try out the examples in the [[API]].
