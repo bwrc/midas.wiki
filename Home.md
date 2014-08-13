@@ -1,0 +1,7 @@
+Welcome to the MIDAS wiki!
+
+# What is MIDAS?
+
+MIDAS (Modular Integrated Distributed Analysis System) is a system for online analysis of physiologic signals or other streaming time series and easy integration into online machine learning frameworks.
+
+This WIKI contains information describing the design, installation and usage of MIDAS.
