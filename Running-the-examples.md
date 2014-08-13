@@ -11,15 +11,16 @@ In order to start the stream, run the script
   midas_stream_example.py
 ```
 To start the two MIDAS nodes, run the script
-
+```
   midas_node_example_A.py
-
+```
 and
-
+```
   midas_node_example_B.py
-
+```
 in different terminals (processes) than the streamer.
 
 Finally, start the dispatcher by running
-
+```
   midas_dispatcher_example.py
+```
