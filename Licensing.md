@@ -1,4 +1,4 @@
-MIDAS is licensed under the [MIT license](http://opensource.org/licenses/MIT).
+MIDAS is licensed under the [MIT license](https://github.com/bwrc/midas/blob/master/LICENSE).
 
 MIDAS also requires the following projects:
 
