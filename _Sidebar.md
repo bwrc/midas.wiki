@@ -6,4 +6,4 @@
 5. [[Design goals]]
 6. [[Usage]]
   * [[Running the examples]]
-
+7. [[API]]
