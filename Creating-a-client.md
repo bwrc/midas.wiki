@@ -1,7 +1,8 @@
 A client only needs to be able to retrieve data using the REST JSON [[API]].
 
-This can be done, e.g., as follows in Python:
+This can be done, e.g., as shown below.
 
+## Simple client in Python
 ```
 #!/usr/bin/env python3
 
@@ -16,8 +17,7 @@ print(str(result))
 ```
 
 
-or in [R](http://www.r-project.org)
-
+## Simple client in [R](http://www.r-project.org)
 
 ```
 library(RCurl)
