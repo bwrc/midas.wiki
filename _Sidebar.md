@@ -14,6 +14,7 @@
   * [[Configuration]]
   * [[Analysis functions]]
   * [[Publishing messages]]
+  * [[Processes]]
   * [[Receiving data streams]]
 9. [[Usage]]
   * [[Running the examples]]
