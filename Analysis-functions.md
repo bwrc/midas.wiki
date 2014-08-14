@@ -17,3 +17,21 @@ def metric_b(self, x):
 ```
 
 In this example, the analysis node now has access to all of the methods of the class *MidasNodeExample*. This is required, e.g., when one wants to publish messages, which is described next. Publishing messages requires that the analysis function has access to the *message_queue* of the node, and hence such an analysis function must be written as a class method of the node.
+
+### Adding all analysis functions from an external file
+If analysis functions are defined in an external file, it is not necessary to add each analysis function separately to the *metric_functions* array.
+
+First, the external module with the analysis functions is imported:
+```
+import MyAnalysisFunctions
+```
+
+Then, the following syntax can be used in the node's *__init__*-function.
+
+```
+self.metric_functions = [i[1] for i in inspect.getmembers(MyAnalysisFunctions, inspect.isfunction)]
+self.generate_metric_lists()
+```
+
+### Documenting functions
+It is essential that each analysis function is documented using a [docstring](http://legacy.python.org/dev/peps/pep-0257/). The **first line** of the docstring is extracted from the function when the method *self.generate_metric_lists()* is called, and it is reported as a description of the analysis function, accessible through the [[API]]. In short, the **first line** of the docstring should be a short description of the analysis function that provides information to the user regarding the analysis function.
