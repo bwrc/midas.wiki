@@ -58,40 +58,5 @@ if __name__ == '__main__':
         node.show_ui()
 ```
 
-### Analysis functions defined externally
-This example introduces the way that new analysis functions are added. Analysis functions can reside either in separate classes, in which case they must be imported, or inside the same file as the node. An analysis function is added to the node by appending it to the array *self.metric_functions = []*. After this, one must call the method *self.generate_metric_lists()* in the *__init__*-method of the node.
 
-### Analysis functions defined internally as class methods
-It is also possible to add metric functions as class methods. An example of this is, e.g.,
 
-```    
-def metric_b(self, x):
-     """ Returns the metric B calculated from the data. """
-
-     x = random.random()
-
-     print('sending message')
-     self.message_queue.put('A calculating metric_b')
-
-     return(x)
-```
-
-In this example, the analysis node now has access to all of the methods of the class *MidasNodeExample*. This is required, e.g., when one wants to publish messages, which is described next. Publishing messages requires that the analysis function has access to the *message_queue* of the node, and hence such an analysis function must be written as a class method of the node.
-
-### Publishing messages
-In order to publish messages, the following code must be added to the node's *__init__* -method:
-
-```
-self.topic_list = {'topic_one' : 'a test topic'}
-
-```
-
-This is a dictionary that holds certain topics, that are used by the node to signal events to clients. The clients are able to request a list of available topics through the [[API]] and can use the topics to filter events (this must be done internally in the client).
-
-In order to send a messages, it is placed in the node's message queue:
-```
-self.message_queue.put('A calculating metric_b')
-
-```
-
-Also, in the node's [[Configuration]], the option *run_publisher* must be set to *True*.
