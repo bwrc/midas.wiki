@@ -11,7 +11,7 @@
   * [[Dispatcher]]
 8. [[Creating new nodes]]
   * [[Communication protocol]]
-  * [[Configuration]]
+  * [[Configuring a node]]
   * [[Analysis functions]]
   * [[Publishing messages]]
   * [[Processes]]
