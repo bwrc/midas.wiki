@@ -11,6 +11,8 @@
   * [[Dispatcher]]
 8. [[Creating new nodes]]
   * [[Communication protocol]]
+  * [[Configuration]]
+  * [[Analysis functions]]
 9. [[Usage]]
   * [[Running the examples]]
 10. [[API]]
