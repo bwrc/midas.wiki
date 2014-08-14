@@ -4,4 +4,8 @@ In many cases, physiologic signals are analyzed individually, and conclusions ar
 
 Recent research promotes the idea of using indices representing cognitive state for adaptive control of systems in human-computer interaction. To achieve this, the physiology must be analysed online. Also, the context can determine which physiologic signals are relevant for constructing indices representing some cognitive state, such as, e.g., mental workload.
 
-The goal of the MIDAS system is to provide a modular framework to facilitate (i) adding new physiologic signals to the analysis system, (ii) construction of online analysis modules, (iii) integration of processing of physiologic signals into machine learning systems.
+The goal of the MIDAS system is to provide a modular framework to facilitate
+
+* adding new physiologic signals to the analysis system
+* construction of online analysis modules
+* integration of processing of physiologic signals into machine learning systems.
