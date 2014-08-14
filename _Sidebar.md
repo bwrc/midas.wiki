@@ -13,6 +13,8 @@
   * [[Communication protocol]]
   * [[Configuration]]
   * [[Analysis functions]]
+  * [[Publishing messages]]
+  * [[Receiving data streams]]
 9. [[Usage]]
   * [[Running the examples]]
 10. [[API]]
