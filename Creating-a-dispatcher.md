@@ -23,3 +23,4 @@ if __name__ == "__main__":
 
 ```
 
+In addition to this, the dispatcher must be configured as described in [[Configuring the dispatcher]].
