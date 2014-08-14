@@ -11,7 +11,7 @@ The steps involved in creating a new node are as follows.
 
 ## Subclassing the BaseNode
 
-A minimal new primary node with one analysis function is created as follows:
+The sections describing how to create new nodes is based on the following code, which shows how to create a minimal new primary node.
 
 ```
 #!/usr/bin/env python3
