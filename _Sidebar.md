@@ -10,7 +10,7 @@
   * [[Node]]
   * [[Dispatcher]]
 8. [[Creating new nodes]]
-  * [[Communications protocol]]
+  * [[Communication protocol]]
 9. [[Usage]]
   * [[Running the examples]]
 10. [[API]]
