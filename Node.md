@@ -1,7 +1,11 @@
 ## MIDAS node
 The MIDAS node is a processing unit in the MIDAS network. Nodes can be of two main types. A node that receives a physiologic signal, processes it and performs feature extraction can be considered a **primary node**, whereas *intelligence nodes* that use information provided by the primary nodes are considered **secondary nodes**. In short, primary nodes rely directly on some raw signal (time series), whereas secondary nodes utilize refined information provided by primary nodes.
 
-All nodes share a similar architecture. The main functions of a node are described below.
+All nodes share a similar architecture. The architecture of a node is shown in Figure 3, and the main functions of the node are described below.
+
+[[images/node.png|width=300px]]
+
+*Figure 3. Architecture of a MIDAS node*
 
 ### Receiver
 The receiver reads incoming data, either from an LSL stream in the case of a primary node, or requests data from other nodes in the case of a secondary node.
