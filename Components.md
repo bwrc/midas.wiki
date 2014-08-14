@@ -1,4 +1,10 @@
 An example of a MIDAS system network is shown in Figure 2.
+A MIDAS network is composed of
+
+1. One or more clients.
+2. One or more nodes.
+3. A dispatcher
+
 
 [[images/components.png|width=500px]]
 
