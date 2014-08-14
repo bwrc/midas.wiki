@@ -1,0 +1,1 @@
+Before the MIDAS system is used in some application, a new [[Node]] has to be created.
