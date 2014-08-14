@@ -1,6 +1,6 @@
 ### Reveiving a data stream
 
-The properties of the data stream (an LSL-stream) being received by the node must first be configured, using the options in [[Configuration]].
+The properties of the data stream (an LSL-stream) being received by the node must first be configured, using the options in [[Configuring the node]].
 
 The relevant options are, e.g.,
 ```
