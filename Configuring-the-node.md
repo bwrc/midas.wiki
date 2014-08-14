@@ -10,7 +10,7 @@ nodedesc=An example node
 sampling_rate=500
 ```
 
-The options in the INI-file are described below:
+The options in the INI-file relevant for a node are described below:
 
 <table
 <tr><td>**Option**</td><td>**Description**</td><td>**Example**</td></tr>
