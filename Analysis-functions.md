@@ -1,0 +1,19 @@
+### Analysis functions defined externally
+This example introduces the way that new analysis functions are added. Analysis functions can reside either in separate classes, in which case they must be imported, or inside the same file as the node. An analysis function is added to the node by appending it to the array *self.metric_functions = []*. After this, one must call the method *self.generate_metric_lists()* in the *__init__*-method of the node.
+
+### Analysis functions defined internally as class methods
+It is also possible to add metric functions as class methods. An example of this is, e.g.,
+
+```    
+def metric_b(self, x):
+     """ Returns the metric B calculated from the data. """
+
+     x = random.random()
+
+     print('sending message')
+     self.message_queue.put('A calculating metric_b')
+
+     return(x)
+```
+
+In this example, the analysis node now has access to all of the methods of the class *MidasNodeExample*. This is required, e.g., when one wants to publish messages, which is described next. Publishing messages requires that the analysis function has access to the *message_queue* of the node, and hence such an analysis function must be written as a class method of the node.
