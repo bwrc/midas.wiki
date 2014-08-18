@@ -14,4 +14,4 @@ self.message_queue.put('A calculating metric_b')
 
 ```
 
-Also, in the node's [[Configuration]], the option *run_publisher* must be set to *True*.
+Also, in the node's [[Configuring the node]], the option *run_publisher* must be set to *True*.
