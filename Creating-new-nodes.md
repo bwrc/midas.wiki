@@ -4,7 +4,7 @@ The steps involved in creating a new node are as follows.
 
 1. MIDAS is written in Python and is object-oriented. A new node is hence written by creating a new class, which inherits from the *BaseNode* object in MIDAS.
 
-2. After the new node is created, it must be configured by writing a configuration section in an INI-file, as described on the [[Configuration]] page.
+2. After the new node is created, it must be configured by writing a configuration section in an INI-file, as described on the [[Configuring the node]] page.
 
 3. In the configuration for the dispatcher, make sure that the dispatcher is configured to contact the new node.
 
