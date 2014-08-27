@@ -2,7 +2,7 @@ MIDAS is licensed under the [MIT license](https://github.com/bwrc/midas/blob/mas
 
 MIDAS also requires the following projects:
 
-* [Python](https://www.python.org) [Python Software Foundation License](https://docs.python.org/3/license.html)
+* [Python](https://www.python.org) which is licensed under the [Python Software Foundation License](https://docs.python.org/3/license.html)
 * [Lab Streaming Layer](https://code.google.com/p/labstreaminglayer/) for handling of signal streams (MIT license)
 * [ZeroMQ](http://zeromq.org/) using the [PyZMQ](https://github.com/zeromq/pyzmq/) Python bindings for interprocess communication (LGPL license)
 * [Bottle](http://bottlepy.org/docs/dev/index.html) to provide a web framework (MIT license)
