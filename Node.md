@@ -20,7 +20,7 @@ The responder processes incoming requests to the node and performs tasks dependi
 
 
 ### Beacon
-Each node in the MIDAS network implements a beacon, based on zbeacon (http://czmq.zeromq.org/manual:zbeacon) which allows the nodes to be automatically discovered by the dispatcher. This means that each node has a beacon broadcasting information concerning the node which apart from transmitting status messages also provides heartbeating. The beacons are utilised by the dispatcher.
+Each node in the MIDAS network implements a beacon which allows the nodes to be automatically discovered by the dispatcher. This means that each node has a beacon broadcasting information concerning the node which apart from transmitting status messages also provides heartbeating. The beacons are utilised by the dispatcher.
 
 Each beacon broadcasts a message with the information fields on UDP port 5670.
 
