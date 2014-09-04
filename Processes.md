@@ -2,7 +2,7 @@ Nodes are capable of running multiple background processes. Background processes
 
 A background process is always created as a class method, i.e., the body of a basic node with one background process is written as follows:
 
-```
+```python
 class MidasNodeExample(MidasNodeBase):
     def __init__(self, *args):
         super().__init__(*args)
