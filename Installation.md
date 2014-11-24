@@ -8,3 +8,5 @@ In order to install MIDAS, do as follows:
 ```
   pip install -r requirements.txt
 ```
+
+Please note that MIDAS requires Python 3.
