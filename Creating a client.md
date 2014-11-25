@@ -8,10 +8,10 @@ This can be done, e.g., as shown below.
 
 import requests
 
-apicall = "http://midas_dispatcher:8080/example_node_A/metric/metric_a;Ch1;1;3/10:5"
+apicall = "http://midas_dispatcher:8080/example_node_A/metric/metric_a:Ch1:1:3/10:5"
 
 r       = requests.get(apicall)
-result  = r.json()
+result  = r.json
 
 print(str(result))
 ```
