@@ -33,4 +33,4 @@ All broadcast messages are relayed through the dispatcher also in this model, fo
 If a client wants to subscribe to messages that are broadcast in the MIDAS system, the language that the client is written in must be any of the languages for which there exists [bindings for ZeroMQ](http://zeromq.org/bindings:_start).
 
 ### Analysis functions
-Depending on the type of request, the responder calls the analysis function, which calculates metrics from the data in the node, and returns the results. In contrast to the other parts of node, the analysis functions are task-specific and are to be written by the user.
+Depending on the type of request, the responder calls the analysis function, which calculates metrics from the data in the node, and returns the results. Analysis functions can also be processes that automatically calculate and store processed values from the raw data. Processed values show up as secondary channels of the node. In contrast to the other parts of node, the analysis functions are task-specific and are to be written by the user.
