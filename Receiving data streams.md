@@ -11,6 +11,8 @@ sampling_rate        = 500
 buffer_size_s        = 10
 lsl_stream_name      = Dummy
 ```
+The most important option is the lsl_stream_name which is used to identify and connect to the stream. This option should have the same value as the corresponding LSL-stream.
+
 also if the node produces secondary data, the following options must be defined:
 ```ini
 secondary_data			= True
