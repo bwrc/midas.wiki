@@ -17,11 +17,9 @@ The sections describing how to create new nodes is based on the following code, 
 #!/usr/bin/env python3
 
 import sys
-import inspect
-import random
+import numpy
 
 from midas.node import BaseNode
-from midas import pylsl_python3 as lsl
 from midas import utilities as mu
 
 # ------------------------------------------------------------------------------
@@ -36,16 +34,14 @@ class MidasNodeExample(BaseNode):
         self.metric_functions = []
         self.metric_functions.append(metric_a)
 
-        self.generate_metric_lists()
-
 # ------------------------------------------------------------------------------
 # Define an analysis functions.
 # ------------------------------------------------------------------------------
 
-def metric_a(x, bstart, bstop):
-    """ Returns the metric A calculated from the data. The function takes parameters bstart and bstop."""
-    x = random.random()
-    return(x)
+def metric_a(x):
+    """ Calculates the mean of the first channel of incoming data"""
+    y = numpy.mean(x['data'][0])
+    return y
 
 # ------------------------------------------------------------------------------
 # Run the node if started from the command line
@@ -57,6 +53,3 @@ if __name__ == '__main__':
         node.start()
         node.show_ui()
 ```
-
-
-
