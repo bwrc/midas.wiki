@@ -54,7 +54,7 @@ if __name__ == '__main__':
     node = mu.midas_parse_config(MidasNodeExample, sys.argv)
 
     if node is not None:
-        node.start()First
+        node.start()
         node.show_ui()
 ```
 
