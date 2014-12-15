@@ -8,7 +8,7 @@ The messages in the MIDAS Messaging Protocol can be of three types:
 a command used to request system information from a node or to control the node (not yet implemented)
 
 2. **metric**
-request a basic metric (feature) derived from one physiologic signal, e.g., average heart rate or a higher-level index representing some cognitive state (e.g. mental workload), calculated using a combination of one or more features from one or more physiologic signals.
+request a basic metric (feature) derived from a signal, e.g., average heart rate from an ECG signal or a higher-level index representing some cognitive state (e.g. mental workload), calculated using a combination of one or more features from one or more signals.
 
 3. **data**
 request raw signal data from the node
