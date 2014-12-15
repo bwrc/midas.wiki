@@ -9,3 +9,4 @@ The goal of the MIDAS system is to provide a modular framework to facilitate
 * adding new physiologic signals to the analysis system
 * construction of online analysis modules
 * integration of processing of physiologic signals into machine learning systems.
+* make MIDAS compatible with the internet of things (IoT)
