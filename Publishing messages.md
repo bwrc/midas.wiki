@@ -1,4 +1,6 @@
 ### Publishing messages
+(Publishing system is mostly experimental in the current version. Use with caution.)
+
 In order to publish messages, the following code must be added to the node's *__init__* -method:
 
 ```python
