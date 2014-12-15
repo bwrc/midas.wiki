@@ -38,9 +38,15 @@ class MidasNodeExample(BaseNode):
     # ------------------------------------------------------------------------------
 
     def metric_a(x):
-        """ Calculates the mean of the first channel of incoming data"""
+        """ Calculates the mean of the first channel of incoming data """
         y = numpy.mean(x['data'][0])
         return y
+
+    def metric_b(self, x):
+         """ Dummy function that returns a random number regardless of the input """
+
+         y = random.random()
+         return y
 
     # ------------------------------------------------------------------------------
     # Run the node if started from the command line
