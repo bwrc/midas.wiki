@@ -8,21 +8,21 @@ The examples shows how to
 
 In order to start the stream, run the script
 ```
-  midas_stream_example.py
+  stream_example.py
 ```
 To start the two MIDAS nodes, run the script
 ```
-  midas_node_example_A.py config.ini node_A
+  node_example_a.py config.ini node_a
 ```
 and
 ```
-  midas_node_example_B.py config.ini node_B
+  node_example_b.py config.ini node_b
 ```
 in different terminals (processes) than the streamer.
 
 Finally, start the dispatcher by running
 ```
-  midas_dispatcher_example.py config.ini dispatcher
+  dispatcher_example.py config.ini dispatcher
 ```
 
 You can now try out the examples in the [[API]].
