@@ -5,9 +5,9 @@ The configuration of the MIDAS system is performed using text files in the [INI-
 The options are given as key-value -pairs, e.g.
 ```ini
 [section_name]
-nodename=example_node
-nodedesc=An example node
-sampling_rate=500
+nodename = example_node
+nodedesc = An example node
+sampling_rate = 500
 ```
 
 The options in the INI-file relevant for a node are described below:
@@ -24,10 +24,10 @@ The options in the INI-file relevant for a node are described below:
 <tr><td>port_publisher</td><td>Port used by the node to publish messages</td><td>5013</td></tr>
 <tr><td>run_publisher</td><td>Boolean indicating if the node runs a publisher</td><td>True</td></tr>
 <tr><td>n_workers</td><td>Integer indicating how many responders the node runs simultaneously</td><td>3</td></tr>
-<tr><td>n_channels</td><td>Integer indicating how many data channels that are present in the data streamn received by the node </td><td>2
-<tr><td>channel_names</td><td>Channel names as strings.</td><td>Ch1, Ch2</td></tr>
+<tr><td>n_channels</td><td>Integer indicating the number of data channels present in the data stream received by the node </td><td>2
+<tr><td>channel_names</td><td>Channel names as strings</td><td>Ch1, Ch2</td></tr>
 
-<tr><td>lsl_stream_name</td><td>Name of the LSL stream to connect to</td><td>Dummy</td></tr>
+<tr><td>lsl_stream_name</td><td>Name of the LSL stream to connect to</td><td>MyStream</td></tr>
 <tr><td>sampling_rate</td><td>The sampling rate of the data stream </td><td>500</td></tr>
 <tr><td>buffer_size_s</td><td>Buffer size of primary data stream in seconds</td><td>10</td></tr>
 <tr><td>channel_descriptions</td><td>Channel names</td><td>First channel,Second channel</td></tr>
@@ -36,7 +36,7 @@ The options in the INI-file relevant for a node are described below:
 <tr><td>secondary_data</td><td>Boolean indicating if the node produces secondary data</td><td>False</td></tr>
 <tr><td>n_channels_secondary</td><td>Number of secondary channels</td><td>2</td></tr>
 <tr><td>buffer_size_samples_secondary</td><td>Number of samples in the secondary data buffers</td><td>300</td></tr>
-<tr><td>channel_names_secondary</td><td>Secondary channel names</td><td>S-Ch1, S-Ch2</td></tr>
-<tr><td>channel_descriptions_seconday</td><td>Secondary channel descriptions</td><td>Secondary Channel 1,Secondary channel 2</td></tr>
+<tr><td>channel_names_secondary</td><td>Secondary channel names</td><td>S_Ch1, S_Ch2</td></tr>
+<tr><td>channel_descriptions_secondary</td><td>Secondary channel descriptions</td><td>Secondary Channel 1,Secondary channel 2</td></tr>
 
 </table>
