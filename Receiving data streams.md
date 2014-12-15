@@ -1,4 +1,4 @@
-### Reveiving a data stream
+### Receiving a data stream
 A node gets the raw data from a sensor through the lab streaming layer (LSL) network. In order to communicate with the stream the node must be configured to receive the data by using the options in [[Configuring the node]].
 
 The relevant options for receiving signals are:
