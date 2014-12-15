@@ -1,17 +1,16 @@
-Before the MIDAS system is used in some application, a new [[Node]] has to be created.
+Before the MIDAS system can be used, one or more new (nodes)[[Node]] have to be created.
 
 The steps involved in creating a new node are as follows.
 
-1. MIDAS is written in Python and is object-oriented. A new node is hence written by creating a new class, which inherits from the *BaseNode* object in MIDAS.
+1. MIDAS uses an object-oriented approach. A new node is constructed by creating a new class that inherits from the *BaseNode* class in MIDAS.
 
-2. After the new node is created, it must be configured by writing a configuration section in an INI-file, as described on the [[Configuring the node]] page.
+2. After a new node is created, it must be configured by writing a configuration section in an INI-file, as described on the [[Configuring the node]] page.
 
 3. In the configuration for the dispatcher, make sure that the dispatcher is configured to contact the new node.
 
 
 ## Subclassing the BaseNode
-
-The sections describing how to create new nodes is based on the following code, which shows how to create a minimal new primary node. In this example node the metric function metric_a is a separate function but could just as well be a class method or a function of a separate module.
+The sections describing how to create new nodes is based on the following code, which shows how to create a minimal new primary node. In this example node, the metric function *metric_a* is a separate function but could just as well be a class method or a function in a separate module.
 
 ```python
 #!/usr/bin/env python3
