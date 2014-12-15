@@ -43,7 +43,12 @@ class MidasNodeExample(BaseNode):
         return y
 
     def metric_b(self, x):
-         """ Dummy function that returns a random number regardless of the input """
+         """ Dummy function that returns a random number regardless of the input and
+             broadcasts a status message.
+         """
+
+         print('sending message')
+         self.message_queue.put('A calculating metric_b')
 
          y = random.random()
          return y
