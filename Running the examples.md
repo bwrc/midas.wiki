@@ -1,8 +1,8 @@
 The examples are found in the 'examples' directory of the main MIDAS repository.
 
-The examples shows how to
+The examples show how to
 
-1. Start an [LSL](https://code.google.com/p/labstreaminglayer/) stream streaming random data.
+1. Start an [LSL stream](https://code.google.com/p/labstreaminglayer/) streaming random data.
 2. Start two MIDAS nodes.
 3. Start the MIDAS dispatcher.
 
