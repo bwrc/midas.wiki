@@ -33,22 +33,22 @@ class MidasNodeExample(BaseNode):
         self.metric_functions = []
         self.metric_functions.append(metric_a)
 
-# ------------------------------------------------------------------------------
-# Define an analysis functions.
-# ------------------------------------------------------------------------------
+    # ------------------------------------------------------------------------------
+    # Define analysis functions.
+    # ------------------------------------------------------------------------------
 
-def metric_a(x):
-    """ Calculates the mean of the first channel of incoming data"""
-    y = numpy.mean(x['data'][0])
-    return y
+    def metric_a(x):
+        """ Calculates the mean of the first channel of incoming data"""
+        y = numpy.mean(x['data'][0])
+        return y
 
-# ------------------------------------------------------------------------------
-# Run the node if started from the command line
-# ------------------------------------------------------------------------------
-if __name__ == '__main__':
-    node = mu.midas_parse_config(MidasNodeExample, sys.argv)
+    # ------------------------------------------------------------------------------
+    # Run the node if started from the command line
+    # ------------------------------------------------------------------------------
+    if __name__ == '__main__':
+        node = mu.midas_parse_config(MidasNodeExample, sys.argv)
 
-    if node is not None:
-        node.start()
-        node.show_ui()
+        if node is not None:
+            node.start()
+            node.show_ui()
 ```
