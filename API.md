@@ -1,5 +1,7 @@
 MIDAS uses a REST JSON API.
 
+The API can be found [here](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bwrc/midas/api/index.html).
+
 The API can be automatically generated from the source code using apiDoc as follows.
 
 1. Install [apiDoc](http://apidocjs.com/)
