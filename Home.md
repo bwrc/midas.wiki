@@ -6,4 +6,4 @@ MIDAS (Modular Integrated Distributed Analysis System) is a system for online an
 
 This wiki contains information describing the design, installation and usage of MIDAS.
 
-You can find the source code at [https://github.com/bwrc/midas]
+You can find the source code at https://github.com/bwrc/midas
