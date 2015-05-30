@@ -1,5 +1,7 @@
 ## MIDAS node
-The **MIDAS node** is the basic processing unit in the MIDAS framework. Nodes can be of two main types. A node that receives a physiologic signal, processes it and performs feature extraction can be considered a **primary node**, whereas *intelligence nodes* that use information provided by the primary nodes are considered **secondary nodes**. In short, primary nodes rely directly on some raw signal (time series), whereas secondary nodes utilize refined information provided by primary nodes.
+The **MIDAS node** is the basic processing unit in the MIDAS framework. Nodes can be of two main types. A node that receives a physiologic signal, processes it and performs feature extraction can be considered a **primary node**, whereas *secondary nodes* can be used for all other purposes. 
+
+In short, primary nodes rely directly on some raw signal (basically time series) and must be connected to an incoming LSL-datastream. Primary nodes have in-built properties for storing and accessing collected raw data. Secondary nodes have no such requirements and can be used, for example, as intelligence nodes performing data fusion over several primary nodes or as completely custom nodes that get their data in a user-specified format.
 
 All nodes share a similar architecture. The architecture of a node is shown in Figure 3, and the main functions of the node are described below.
 
