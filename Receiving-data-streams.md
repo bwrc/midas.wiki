@@ -30,4 +30,4 @@ The primary data channels in the node all share the same *time array*, i.e., it 
 
 However, the secondary data channels in the node each have their own time array. This means, that each secondary data channel can have a different sampling rate. However, all secondary data channel arrays are of equal size (*buffer_size_samples_secondary* in the INI file).
 
-Once these options are correctly configured, the node will automatically receive the data stream (with one or more channels) and store the data, for each channel, in a circular buffer of size (in samples) *sampling_rate* * *buffer_size_s*.
+Once these options are correctly configured, the node will automatically receive the data stream (with one or more channels) and store the data, for each channel, in a circular buffer of size (in samples) *sampling_rate* * *buffer_size_s*. If the LSL-stream is operating at a variable sampling rate, setting the sampling rate to 0 in the configuration file will interpet the *buffer_size_s* as samples.
