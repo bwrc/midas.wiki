@@ -10,7 +10,7 @@ The steps involved in creating a new node are as follows.
 
 
 ## Subclassing the BaseNode
-The sections describing how to create new nodes is based on the following code, which shows how to create a minimal new primary node. In this example node, the metric function *metric_a* is a separate function but could just as well be a class method or a function in a separate module.
+The sections describing how to create new nodes is based on the following code, which shows how to create a minimal new primary node. In this example node, the metric function *metric_a* is a separate function but could just as well be a class method or a function in a separate module. More details about writing metric functions for nodes can be found in the section [[Analysis functions]]
 
 ```python
 #!/usr/bin/env python3
@@ -30,8 +30,8 @@ class MidasNodeExample(BaseNode):
 
         # Generate dict for metric descriptions and function pointers
         # these are saved to metric_list and metric_functions dicts
-        self.metric_functions = []
         self.metric_functions.append(metric_a)
+        self.metric_functions.append(metric_b)
 
     # ------------------------------------------------------------------------------
     # Define analysis functions.
