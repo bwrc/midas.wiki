@@ -55,11 +55,9 @@ It is essential that each analysis function is documented using a [docstring](ht
 An analysis function is called through the [[API]] using the following syntax:
 
 ```
-http://midas_dispatcher/node_name/metric/metric_b;Ch1;1;3/10:6
+http://midas_dispatcher/node_name/metric/{"type":"metric_b", "channels":["Ch1"], "time_window":[10, 6], "arguments":[1,3]}
 ```
 
 Please refer to the [[API]] for details.
 
 In brief, in this API call, the analysis function *metric_b* is called with the parameters *bstart=1*, *bstop=3*, using data from channel *Ch1* and a time window starting 10 seconds ago with a length of 6 seconds.
-
-In the API calls, the first parameter following the name of the analysis function is **always** one or more channel names (multiple channels separated by commas). The following parameters, each separated by a colon (:), are the parameters in the order that they appear in the definition of the function. Functions are hence called using positional arguments, which means that the order of the arguments is essential.
