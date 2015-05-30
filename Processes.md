@@ -30,7 +30,8 @@ A more complete example of a background process is described next. In this examp
         
         while self.run_state.value:
             # Pull 10 seconds of 'primary' data
-            data, times = self.data_snapshot([10, 10])
+            snapshot = self.snapshot_data(self.channel_names)
+            data, times = self.unpack_snapshot(snapshot, self.channel_names, [10, 10])
         
             # Calculate mean and standard deviation of this 10 second chunk from
             # channel 0
