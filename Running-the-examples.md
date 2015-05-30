@@ -34,4 +34,4 @@ http://127.0.0.1:8080/test
 http://127.0.0.1:8080/status/nodes  
 http://127.0.0.1:8080/example_node_a/status/data  
 http://127.0.0.1:8080/example_node_a/status/metrics  
-http://127.0.0.1:8080/example_node_a/data/{"channels":["Ch1"], "time_window":[5]}  
+http://127.0.0.1:8080/example_node_a/data/'{"channels":["Ch1"], "time_window":[5]}'
