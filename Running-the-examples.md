@@ -22,7 +22,7 @@ in different terminals (processes) than the streamer.
 
 Finally, start the dispatcher by running
 ```
-  dispatcher_example.py config.ini dispatcher
+  midas-dispatcher config.ini dispatcher
 ```
 
 You can now try out the examples in the [[API]].
