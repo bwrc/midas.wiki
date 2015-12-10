@@ -1,5 +1,5 @@
 A dispatcher typically does not need to be modified in the same way as a node.
-It is hence usually sufficient to just launch MIDAS dispatcher as follows (provided you installed MIDAS with PIP):
+It is hence usually sufficient to just launch MIDAS dispatcher from a terminal as follows (provided you installed MIDAS with PIP):
 
 
 ```bash
