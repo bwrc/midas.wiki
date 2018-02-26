@@ -13,7 +13,7 @@ primary_sampling_rate = 500
 The options in the INI-file relevant for a node are described below:
 
 <table
-<tr><td>**Option**</td><td>**Description**</td><td>**Example**</td></tr>
+<tr><td><b>Option</b></td><td><b>Description</b></td><td><b>Example</b></td></tr>
 <tr><td>node_name</td><td>The name of the node</td><td>example_node_A</td></tr>
 <tr><td>node_type</td><td>The type of the node</td><td>test</td></tr>
 <tr><td>node_id</td><td>The ID of the node</td><td>01</td></tr>
