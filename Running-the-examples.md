@@ -1,4 +1,4 @@
-The examples are found in the 'examples' directory of the main MIDAS repository.
+The examples are found in the [[examples directory|https://github.com/bwrc/midas/tree/master/examples]] of the main MIDAS repository.
 
 The examples show how to
 
