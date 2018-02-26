@@ -1,4 +1,4 @@
-Before the MIDAS system can be used, one or more new (nodes)[[Node]] have to be created.
+Before the MIDAS system can be used, one or more new [[nodes|Node]] have to be created.
 
 The steps involved in creating a new node are as follows.
 
